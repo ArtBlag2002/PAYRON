@@ -4,8 +4,13 @@
            "HashCode":"7ccea7119dccfd92b89371e7a888ea845b7162011d316e6e80e38c393eada2a6",
            "EndDate":"Infinity"
      },
-     {
+{
            "Name":"Самусь",
+           "HashCode":"4de0ec14ca0bde9780feaa47e2c28a5f41d13acbd5425767fa8998c64a5b7295",
+           "EndDate":"Infinity"
+     },
+     {
+           "Name":"Самусь-запасний",
            "HashCode":"011e67609d03825f1c6dbf853a02bb1736c6f0d4bdbe7a4f5f9bda884ca25edd",
            "EndDate":"Infinity"
      },
