@@ -25,18 +25,13 @@
            "EndDate":"Infinity"
      },
      {
-           "Name":"Романюк",
-           "HashCode":"c8416acc0038d939ab38053e0b8d03d37afaa104bfb0e083",
-           "EndDate":"2026-12-12"
-     },
-     {
            "Name":"Козяр",
            "HashCode":"fa197ee12b342cc4b202ef44dacc5a5b6f526b2d777dcb0ce342f881e4cbc2a1",
            "EndDate":"Infinity"
      },
      {
            "Name":"Шарлай",
-           "HashCode":"b9a090ad30324997d0e83758b67874ed26a66da061ec1d70fbff92ddab183bd",
+           "HashCode":"b9a0905ad30324997d0e83758b67874ed26a66da061ec1d70f6ff92ddab183bd",
            "EndDate":"2027-03-03"
      }
 ]
