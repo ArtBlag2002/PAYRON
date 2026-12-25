@@ -33,5 +33,10 @@
            "Name":"Шарлай",
            "HashCode":"b9a0905ad30324997d0e83758b67874ed26a66da061ec1d70fbff92ddab183bd",
            "EndDate":"Infinity"
+     },
+     {
+           "Name":"Гетьман",
+           "HashCode":"be711d1acf9ad59a2dbb5312ef3ba81e3cfdab9bc955702cc67c2a34050c2b3a",
+           "EndDate":"2027-03-03"
      }
 ]
