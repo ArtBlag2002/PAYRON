@@ -17,7 +17,7 @@
      {
            "Name":"Самусь-запасний",
            "HashCode":"011e67609d03825f1c6dbf853a02bb1736c6f0d4bdbe7a4f5f9bda884ca25edd",
-           "EndDate":"Infinity"
+           "EndDate":"08.04.2027"
      },
      {
            "Name":"Петренко",
@@ -32,11 +32,11 @@
      {
            "Name":"Шарлай",
            "HashCode":"b9a0905ad30324997d0e83758b67874ed26a66da061ec1d70fbff92ddab183bd",
-           "EndDate":"Infinity"
+           "EndDate":"08.04.2027"
      },
      {
            "Name":"Гетьман",
            "HashCode":"be711d1acf9ad59a2dbb5312ef3ba81e3cfdab9bc955702cc67c2a34050c2b3a",
-           "EndDate":"Infinity"
+           "EndDate":"08.04.2027"
      }
 ]
