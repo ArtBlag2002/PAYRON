@@ -48,5 +48,10 @@
            "Name":"Довгенко",
            "HashCode":"fd25d2d94d5356bfa2b16a6e53d5834791636c01ce4f45903c37a3404dc2d33e",
            "EndDate":"08.03.2027"
+     },
+     {
+           "Name":"Тверетінов",
+           "HashCode":"a2501c5a8ab52add4886bf346108bf41fa5bf190bcf59c633b2d0771c6c4ce42",
+           "EndDate":"08.04.2027"
      }
 ]
